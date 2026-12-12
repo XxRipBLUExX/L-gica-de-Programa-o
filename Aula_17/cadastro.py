@@ -1,0 +1,10 @@
+import tkinter as tk
+janela = tk.Tk()
+janela.title("Cadastro")
+label_nome = tk.Label(janela, text="Nome:")
+label_nome.pack()
+entrada_nome = tk.Entry(janela)
+entrada_nome.pack()
+botao = tk.Button(janela, text="Cadastrar")
+botao.pack(pady=10)
+janela.mainloop()
